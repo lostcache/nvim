@@ -46,7 +46,7 @@ map("n", "<leader>tt", ":ToggleTerm<CR>", { desc = "Toggle Terminal" })
 map("t", "jk", "<C-\\><C-n>")
 
 -- Clear search
-map("n", "<leader>n", ":nohl<CR>")
+map("n", "<leader>n", ":nohl<CR>", {silent = true})
 
 -- Buffer navigation
 map("n", "H", ":bprev<CR>")
