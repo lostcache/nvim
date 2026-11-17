@@ -14,7 +14,7 @@ require("formatter")
 
 require("plugins.aether")
 
-vim.cmd.colorscheme("vim_default")
+vim.cmd.colorscheme("white_on_black")
 
 -- Statusline: consistent bar background, only mode text color changes
 -- local function set_mode_hl()
