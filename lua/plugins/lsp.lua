@@ -77,10 +77,19 @@ local servers = {
 			},
 		},
 	},
+	rust_analyzer = {
+		settings = {
+			["rust-analyzer"] = {
+				check = {
+					command = "clippy",
+				},
+			},
+		},
+	},
 }
 
 -- Servers enabled with defaults from lspconfig
-local plain_servers = { "pyright", "rust_analyzer", "ocamllsp" }
+local plain_servers = { "pyright", "ocamllsp" }
 
 -- Configure and enable servers (only if the server binary is installed)
 -- The binary is resolved from the lspconfig-merged config, since it can
