@@ -16,6 +16,34 @@ vim.api.nvim_create_autocmd("CursorMoved", {
 	end,
 })
 
+-- Strip background color from diagnostic virtual text / inlay hints across all colorschemes
+vim.api.nvim_create_autocmd("ColorScheme", {
+	callback = function()
+		local groups = {
+			"DiagnosticVirtualTextError",
+			"DiagnosticVirtualTextWarn",
+			"DiagnosticVirtualTextInfo",
+			"DiagnosticVirtualTextHint",
+			"DiagnosticVirtualTextOk",
+			"DiagnosticVirtualLinesError",
+			"DiagnosticVirtualLinesWarn",
+			"DiagnosticVirtualLinesInfo",
+			"DiagnosticVirtualLinesHint",
+			"DiagnosticVirtualLinesOk",
+			"LspInlayHint",
+			"LspCodeLens",
+		}
+		for _, group in ipairs(groups) do
+			local hl = vim.api.nvim_get_hl(0, { name = group, link = false })
+			if not vim.tbl_isempty(hl) then
+				hl.bg = nil
+				hl.ctermbg = nil
+				vim.api.nvim_set_hl(0, group, hl)
+			end
+		end
+	end,
+})
+
 -- Custom Commands
 vim.api.nvim_create_user_command("BD", function()
 	local cur_buf = vim.api.nvim_get_current_buf()
