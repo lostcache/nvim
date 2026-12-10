@@ -12,7 +12,6 @@ vim.pack.add({
 	{ src = gh("craftzdog/solarized-osaka.nvim"), version = "f0c2f0ba0bd56108d53c9bfae4bb28ff6c67bbdb" },
 	{ src = gh("blazkowolf/gruber-darker.nvim"), version = "aba065c3a79b58cc3863d5c9db319255abd1258a" },
 	{ src = gh("ribru17/bamboo.nvim"), version = "1309bc88bffcf1bedc3e84e7fa9004de93da774a" },
-	{ src = gh("omacom-io/aether.nvim"), version = "567efb778534e11ee1072d4fe27178f705a27d8a" },
 
 	-- LSP
 	{ src = gh("neovim/nvim-lspconfig"), version = "d20d83b3f24f5884da73a9fc92fdc47e778b8d0d" },

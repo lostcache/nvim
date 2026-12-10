@@ -2,8 +2,7 @@
   "plugins": {
     "aether.nvim": {
       "rev": "567efb778534e11ee1072d4fe27178f705a27d8a",
-      "src": "https://github.com/omacom-io/aether.nvim",
-      "version": "'567efb778534e11ee1072d4fe27178f705a27d8a'"
+      "src": "https://github.com/omacom-io/aether.nvim"
     },
     "auto-session": {
       "rev": "c93a9bfd8a5cbf931a6ead5c824998da874b9f79",
