@@ -1,18 +1,20 @@
--- gruvbox_minimal: a calmer, minimalistic Gruvbox Hard colorscheme.
+-- gruvbox_minimal: a minimalistic classic Gruvbox colorscheme.
 --
 -- Philosophy:
---   - Grounded in Gruvbox's warm dark charcoal (#1d2021) / warm cream paper
---     (#f9f5d7) canvas with warm neutrals carrying identifiers, calls,
---     operators, punctuation, comments, and attributes/preproc/macros.
---   - Five signature Gruvbox accents each answer one high-signal question:
---       * Red    -> keywords, control flow, labels
---       * Green  -> strings, characters, regexes
---       * Yellow -> types, structs, enums, interfaces
---       * Aqua   -> function & method *definitions*, constructors
---       * Purple -> numbers, booleans, constants, variants, escapes
---   - Quiet UI chrome: muted warm-gray line numbers (subtle gold on active
---     line), soft borders/guides, no background on diagnostic virtual text,
---     and full plugin coverage. Supports both dark and light 'background'.
+--   - Uses the authentic morhetz/gruvbox palette (#282828 bg / #ebdbb2 fg on
+--     dark, #fbf1c7 bg / #3c3836 fg on light), stripped of rainbow noise:
+--     warm neutrals carry everyday identifiers, calls, operators, punctuation,
+--     comments, and attributes/preproc/macros.
+--   - Classic Gruvbox accents each answer one high-signal question:
+--       * Red    (#fb4934 / #9d0006) -> keywords, control flow, labels
+--       * Green  (#b8bb26 / #79740e) -> strings, characters, regexes
+--       * Yellow (#fabd2f / #b57614) -> types, structs, enums, interfaces
+--       * Aqua   (#8ec07c / #427b58) -> function & method *definitions*, constructors
+--       * Purple (#d3869b / #8f3f71) -> numbers, booleans, constants, variants
+--       * Orange (#fe8019 / #af3a03) -> escapes, special tokens, active search
+--   - Quiet UI chrome: muted gray line numbers (yellow on active line), subtle
+--     borders/guides, no background on diagnostic virtual text, and full plugin
+--     coverage. Supports both dark and light 'background'.
 --
 -- Usage: vim.cmd.colorscheme("gruvbox_minimal")
 

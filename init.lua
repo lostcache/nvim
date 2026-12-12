@@ -12,7 +12,7 @@ require("plugins")
 
 require("formatter")
 
-vim.cmd.colorscheme("gruvbox_minimal")
+vim.cmd.colorscheme("solarized_minimal")
 
 -- Statusline: consistent bar background, only mode text color changes
 -- local function set_mode_hl()
